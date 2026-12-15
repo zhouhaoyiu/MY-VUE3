@@ -14,6 +14,6 @@ module.exports = {
     })
   ],
   devServer: {
-    contentBase: './'
+    static: false
   }
 }
